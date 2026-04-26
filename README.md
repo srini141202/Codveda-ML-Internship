@@ -3,7 +3,7 @@
 ## Tasks Completed
 
 | Level | Task | Dataset | Key Result |
-
+|-------|------|---------|------------|
 | L1 T1 | Data Preprocessing | Iris | Missing imputation, encoding, standardisation |
 | L1 T2 | Linear Regression | Stock Prices (AAPL) | R² = 0.997 |
 | L2 T1 | Logistic Regression | Sentiment Analysis | AUC = 0.98, Recall = 0.83 |
